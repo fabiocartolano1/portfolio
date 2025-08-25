@@ -1,0 +1,27 @@
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+}
+
+.intro {
+    font-family: monospace;
+    color: var(--accent);
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+.subtitle {
+    font-size: 2rem;
+    color: var(--muted);
+}
+
+.description {
+    margin: 1.5rem 0;
+    max-width: 600px;
+    line-height: 1.6;
+}
